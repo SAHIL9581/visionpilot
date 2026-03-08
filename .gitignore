@@ -1,0 +1,28 @@
+# Environment - NEVER commit this
+.env
+backend/.env
+
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Node
+frontend/node_modules/
+frontend/.next/
+
+# Data & logs
+backend/data/faiss_index/
+data/faiss_index/
+data/screenshots/
+backend/data/screenshots/
+logs/
+backend/logs/
+
+# OS
+.DS_Store
+Thumbs.db
